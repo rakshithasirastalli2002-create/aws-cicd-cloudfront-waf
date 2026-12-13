@@ -1,0 +1,9 @@
+
+{
+  "name": "aws-cicd-cloudfront-waf",
+  "version": "1.0.0",
+  "description": "Static website deployed using AWS CI/CD",
+  "scripts": {
+    "build": "mkdir -p dist && cp index.html style.css script.js dist/"
+  }
+}
