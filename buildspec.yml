@@ -1,18 +1,9 @@
 
 version: 0.2
-
 phases:
-  install:
-    commands:
-      - echo "Installing required dependencies"
-
   build:
     commands:
-      - echo "Building the AWS CI/CD website"
-      - echo "Website build completed successfully"
-
+      - echo Building website
 artifacts:
   files:
-    - index.html
-    - style.css
-    - script.js
+    - '**/*'
