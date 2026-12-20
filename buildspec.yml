@@ -1,9 +1,13 @@
 
 version: 0.2
+
 phases:
   build:
     commands:
-      - echo Building website
+      - echo "Building AWS CI/CD website"
+
 artifacts:
   files:
-    - '**/*'
+    - index.html
+    - style.css
+    - script.js
